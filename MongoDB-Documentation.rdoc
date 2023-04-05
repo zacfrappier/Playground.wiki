@@ -177,7 +177,10 @@ Confirm the deletion in the confirmation dialog box.
 
 These are just a few basic steps to get you started with MongoDB Compass GUI. For more information, refer to the official MongoDB Compass documentation:[ https://docs.mongodb.com/compass/current/](https://docs.mongodb.com/compass/current/)
 
-////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+
+
 Creating a Cluster and Using The Cloud Atlas 
 
 Sign up for a free MongoDB Atlas account at https://www.mongodb.com/cloud/atlas/register. Once you have signed up, log in to your MongoDB Atlas account.
