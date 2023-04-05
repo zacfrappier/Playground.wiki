@@ -1,4 +1,4 @@
-Getting started 
+= ((*= Getting started *))
 
 Below you will find useful resources for understanding the basics of MongoDB. Please reference these while you are becoming acclimated to the fundamentals of using this database. 
 
@@ -20,7 +20,8 @@ https://www.mongodb.com/products/compass
 Here is a link for a cheat sheet of MongoDB commands 
 https://gist.github.com/codeSTACKr/53fd03c7f75d40d07797b8e4e47d78ec
 
-Installing MongoDB
+= ((*Installing MongoDB*))
+
 Sign up for a free MongoDB Atlas account at https://www.mongodb.com/cloud/atlas/register. Once you have signed up, log in to your MongoDB Atlas account.
 
 From the MongoDB Atlas dashboard, click the "Build a New Cluster" button.
@@ -42,7 +43,8 @@ Open a terminal window and run the following command to install the MongoDB Shel
 
 brew install mongodb/brew/mongodb-community-shell
 
-Setting up MongoDB
+
+= ((*= Setting up MongoDB*))
 
 Open a terminal window and run the following command to start the MongoDB Shell:
 
@@ -63,7 +65,7 @@ MongoDB is now set up and ready to use!
 
 
 
-Using MongoDB In the Terminal 
+= ((*= Using MongoDB In the Terminal *))
 Here are some basic commands that you can use to interact with MongoDB:
 
 
@@ -130,7 +132,7 @@ To delete a document, select the document and click the "Delete" button.
 Confirm the deletion in the confirmation dialog box.
 These are just a few basic steps to get you started with MongoDB Compass GUI. For more information, refer to the official MongoDB Compass documentation:[ https://docs.mongodb.com/compass/current/](https://docs.mongodb.com/compass/current/)
 
-Creating a Cluster 
+= ((*Creating a Cluster *))
 and Using The Cloud Atlas 
 
 
