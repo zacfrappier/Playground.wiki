@@ -25,7 +25,7 @@ https://gist.github.com/codeSTACKr/53fd03c7f75d40d07797b8e4e47d78ec
 
 
 
-
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 Installing MongoDB
 
@@ -61,7 +61,7 @@ brew install mongodb/brew/mongodb-community-shell
 
 
 
-
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 Setting up MongoDB
 
@@ -85,7 +85,7 @@ MongoDB is now set up and ready to use!
 
 
 
-
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 Using MongoDB In the Terminal 
 Here are some basic commands that you can use to interact with MongoDB:
@@ -127,7 +127,7 @@ https://gist.github.com/codeSTACKr/53fd03c7f75d40d07797b8e4e47d78ec
 
 
 
-
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 
 Using the MongoDB Compass GUI
@@ -177,7 +177,7 @@ Confirm the deletion in the confirmation dialog box.
 
 These are just a few basic steps to get you started with MongoDB Compass GUI. For more information, refer to the official MongoDB Compass documentation:[ https://docs.mongodb.com/compass/current/](https://docs.mongodb.com/compass/current/)
 
-
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 Creating a Cluster and Using The Cloud Atlas 
 
 Sign up for a free MongoDB Atlas account at https://www.mongodb.com/cloud/atlas/register. Once you have signed up, log in to your MongoDB Atlas account.
