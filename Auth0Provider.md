@@ -10,9 +10,10 @@ npm i @auth0/auth0-react
 set up video:
 https://www.youtube.com/watch?v=pAzqscDx580
 
-------------------------The following only used for development, will be changed on production------
+
+The following only used for development, will be changed on production
 create .env file , child of src folder, write two lines, domain and ID
 import .env to gitignore files
-----------------------------------------------------------------------------------------------------
+
 
 modify index.js files
