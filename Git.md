@@ -1,3 +1,5 @@
+### Git Flow
+
 1) Create a new branch and switch to it
 ```
 git checkout -b <new branch name>
@@ -23,3 +25,12 @@ git push --set-upstream origin <new branch name>
 git checkout main
 git pull
 ```
+
+### Useful commands
+
+Whenever you want to see the status of your local environment (which files have been modified or staged)
+```
+git status
+```
+
+When you want to compare a file with 
