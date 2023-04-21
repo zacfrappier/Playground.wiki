@@ -17,3 +17,6 @@ import .env to gitignore files
 
 
 modify index.js files
+
+when signing in, add your local host to the callback url 
+https://manage.auth0.com/dashboard/us/dev-ezr2jpqdbryydw6b/applications/eMOOQBCyMCJetoVIKMYGdimT3mGs0Uvd/settings
