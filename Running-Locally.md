@@ -11,6 +11,9 @@ npm run start
 ```
 
 ### Backend
+Set the following in back-end/.env:
+* MONGO_URI
+
 To serve the backend on port 3001:
 ```
 cd back-end/
