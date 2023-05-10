@@ -33,4 +33,12 @@ Whenever you want to see the status of your local environment (which files have 
 git status
 ```
 
-When you want to compare a file with 
+When you want to compare your local changes to HEAD
+```
+git diff filename.txt
+```
+
+When you want to compare your staged changes to HEAD
+```
+git diff --cached filename.txt
+```
