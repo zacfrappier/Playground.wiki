@@ -18,7 +18,7 @@ Set the following in back-end/.env:
 | Variable | Description |
 | ----------- | ------------ |
 | MONGO_URI   | URI for the Mongo DB |
-| PORT        | Port to server the backend from 1|
+| PORT        | Port to server the backend from |
 
 To serve the frontend on the port specified in .env (default 3001):
 ```
